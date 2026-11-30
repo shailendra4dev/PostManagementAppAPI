@@ -4,7 +4,7 @@ The backend follows a layered architecture using Node.js, TypeScript, Express.js
 
 The architecture separates API handling, business logic, data access, validation, and application configuration.
 
-![Backend App](./architecture.png)
+![Backend App](./backend-architecture.png)
 
 ### Architecture Components
 
