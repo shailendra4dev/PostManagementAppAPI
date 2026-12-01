@@ -6,24 +6,6 @@ The architecture separates API handling, business logic, data access, validation
 
 ![Backend App](./backend-architecture.png)
 
-### Architecture Components
-
-| Component | Responsibility |
-|---|---|
-| Client Application | Sends REST and GraphQL requests from the React frontend. |
-| REST API Layer | Exposes HTTP endpoints using Express routes and controllers. |
-| GraphQL API Layer | Defines GraphQL queries and mutations using Apollo Server. |
-| Middleware Layer | Handles common request-processing concerns and REST error handling. |
-| Controller Layer | Processes REST requests, validates input, and returns HTTP responses. |
-| Resolver Layer | Maps GraphQL queries and mutations to service operations. |
-| Service Layer | Contains business logic shared by REST controllers and GraphQL resolvers. |
-| Repository Layer | Handles data access operations and isolates the application from the underlying data source. |
-| Model Layer | Defines TypeScript interfaces and domain entities. |
-| Validation Layer | Uses Zod to validate incoming application data. |
-| Configuration Layer | Loads and validates environment variables. |
-| Application Initialization | Configures Express, middleware, routes, and Apollo Server. |
-| Server Initialization | Starts the HTTP server and handles graceful shutdown. |
-
 ### Architecture Layers
 
 1. **API Layer:** Exposes REST and GraphQL endpoints to client applications.
@@ -211,21 +193,6 @@ Contains reusable utility classes and functions shared across different backend 
 | dotenv | Loads environment variables from the `.env` file into the application environment. |
 | UUID | Generates unique identifiers for newly created post records. |
 | npm | Manages project dependencies and executes application scripts. |
-
-## Backend Architecture Layers
-
-The backend follows a layered architecture that separates API handling, business logic, and data access.
-
-| Layer | Responsibility |
-|---|---|
-| API Layer | Exposes REST and GraphQL endpoints and handles incoming client requests. |
-| Controller Layer | Handles REST request processing, input validation, service invocation, and HTTP responses. |
-| Resolver Layer | Maps GraphQL queries and mutations to the appropriate service operations. |
-| Service Layer | Contains business logic and coordinates operations between API handlers and repositories. |
-| Repository Layer | Handles data access operations and isolates the application from the underlying data source. |
-| Model Layer | Defines domain entities, TypeScript types, and runtime validation schemas. |
-| Middleware Layer | Handles cross-cutting request-processing concerns such as centralized error handling. |
-| Configuration Layer | Manages environment variables and centralized application configuration. |
 
 ## Application Request Flow
 
